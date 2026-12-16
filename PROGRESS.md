@@ -1,9 +1,11 @@
 # 전체 진척도
 
-정주행 완료 0/118 (사용자 확인 기준)
+정주행 완료 1/118 (사용자 확인 기준)
+
+과목 종합 완료 0/8 (통합 복습·실습·면접, 사용자 확인 기준)
 
 ## 컴퓨터과학개론
-- [ ] [01강 컴퓨터와 자료 (1)](01-computer-science/01-computer-and-data/README.md)
+- [x] [01강 컴퓨터와 자료 (1)](01-computer-science/01-computer-and-data/README.md)
 - [ ] [02강 컴퓨터와 자료 (2)](01-computer-science/lecture-02/README.md)
 - [ ] [03강 자료구조 (1)](01-computer-science/lecture-03/README.md)
 - [ ] [04강 자료구조 (2)](01-computer-science/lecture-04/README.md)
@@ -18,6 +20,7 @@
 - [ ] [13강 데이터베이스 (1)](01-computer-science/lecture-13/README.md)
 - [ ] [14강 데이터베이스 (2)](01-computer-science/lecture-14/README.md)
 - [ ] [15강 컴퓨터 네트워크](01-computer-science/lecture-15/README.md)
+- [ ] **과목 종합** (통합 복습 20문항 · 통합 실습 · 기술 면접 4문항)
 
 ## 컴퓨터구조
 - [ ] [01강 컴퓨터 구조의 개요 및 디지털논리회로(I)](02-computer-architecture/lecture-01/README.md)
@@ -35,6 +38,7 @@
 - [ ] [13강 입출력 시스템(II)](02-computer-architecture/lecture-13/README.md)
 - [ ] [14강 입출력 시스템(III)](02-computer-architecture/lecture-14/README.md)
 - [ ] [15강 병렬처리시스템](02-computer-architecture/lecture-15/README.md)
+- [ ] **과목 종합** (통합 복습 20문항 · 통합 실습 · 기술 면접 4문항)
 
 ## 알고리즘
 - [ ] [01강 알고리즘 소개 (1)](03-algorithms/lecture-01/README.md)
@@ -52,6 +56,7 @@
 - [ ] [13강 스트링 알고리즘 (2)](03-algorithms/lecture-13/README.md)
 - [ ] [14강 스트링 알고리즘 (3)](03-algorithms/lecture-14/README.md)
 - [ ] [15강 NP-완전 문제](03-algorithms/lecture-15/README.md)
+- [ ] **과목 종합** (통합 복습 20문항 · 통합 실습 · 기술 면접 4문항)
 
 ## 소프트웨어공학
 - [ ] [01강 소프트웨어 공학 개요](04-software-engineering/lecture-01/README.md)
@@ -69,6 +74,7 @@
 - [ ] [13강 클래스 다이어그램과 객체 다이어그램](04-software-engineering/lecture-13/README.md)
 - [ ] [14강 상태 머신 다이어그램](04-software-engineering/lecture-14/README.md)
 - [ ] [15강 컴포넌트, 배포, 패키지 다이어그램](04-software-engineering/lecture-15/README.md)
+- [ ] **과목 종합** (통합 복습 20문항 · 통합 실습 · 기술 면접 4문항)
 
 ## 클라우드컴퓨팅
 - [ ] [01강 클라우드 컴퓨팅의 이해](05-cloud-computing/lecture-01/README.md)
@@ -86,6 +92,7 @@
 - [ ] [13강 클라우드 서비스 트렌드](05-cloud-computing/lecture-13/README.md)
 - [ ] [14강 클라우드 기반 데이터 분석](05-cloud-computing/lecture-14/README.md)
 - [ ] [15강 일기 예보 전송 서비스 구현](05-cloud-computing/lecture-15/README.md)
+- [ ] **과목 종합** (통합 복습 20문항 · 통합 실습 · 기술 면접 4문항)
 
 ## 시뮬레이션
 - [ ] [01강 결정적 시뮬레이션](06-simulation/lecture-01/README.md)
@@ -103,6 +110,7 @@
 - [ ] [13강 확률변수의 발생](06-simulation/lecture-13/README.md)
 - [ ] [14강 입력확률분포 선택](06-simulation/lecture-14/README.md)
 - [ ] [15강 네트워크 시뮬레이션 실습](06-simulation/lecture-15/README.md)
+- [ ] **과목 종합** (통합 복습 20문항 · 통합 실습 · 기술 면접 4문항)
 
 ## AI 리터러시
 - [ ] [01강 AI 리터러시(AI Literacy)란 무엇인가](07-ai-literacy/lecture-01/README.md)
@@ -120,6 +128,7 @@
 - [ ] [13강 AI 윤리](07-ai-literacy/lecture-13/README.md)
 - [ ] [14강 저작권, 가짜 뉴스, 딥페이크](07-ai-literacy/lecture-14/README.md)
 - [ ] [15강 AI 리터러시 종합](07-ai-literacy/lecture-15/README.md)
+- [ ] **과목 종합** (통합 복습 20문항 · 통합 실습 · 기술 면접 4문항)
 
 ## AI 네이티브가 되기 위한 기초소양
 - [ ] [01강 AI 기술 발전 동향 및 활용 사례](08-ai-native/lecture-01/README.md)
@@ -135,3 +144,4 @@
 - [ ] [11강 AI 기반 업무 자동화](08-ai-native/lecture-11/README.md)
 - [ ] [12강 바이브 코딩](08-ai-native/lecture-12/README.md)
 - [ ] [13강 AI 활용 윤리](08-ai-native/lecture-13/README.md)
+- [ ] **과목 종합** (통합 복습 20문항 · 통합 실습 · 기술 면접 4문항)
